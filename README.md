@@ -37,13 +37,3 @@ CreaTuLanding1Arnaez/
 ├── package.json
 └── README.md
 ```
-
-## Cómo subir a GitHub
-
-```
-git init
-git add .
-git commit -m "CreaTuLanding1 - NavBar, CartWidget, ItemListContainer"
-git remote add origin https://github.com/TU_USUARIO/CreaTuLanding1Arnaez.git
-git push -u origin main
-```
